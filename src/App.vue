@@ -15,6 +15,11 @@ import TheWelcome from './components/TheWelcome.vue'
         <h1>Hello World</h1>
       </div>  
     </template>
+    <template>
+      <div>
+        <h1>Hello Nika</h1>
+      </div>  
+    </template>
   </header>
 
   <main>
