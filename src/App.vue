@@ -10,7 +10,11 @@ import TheWelcome from './components/TheWelcome.vue'
     <div class="wrapper">
       <HelloWorld msg="You did it!" />
     </div>
-    <p>Hello World</p>
+    <template>
+      <div>
+        <h1>Hello World</h1>
+      </div>  
+    </template>
   </header>
 
   <main>
